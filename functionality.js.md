@@ -14,6 +14,8 @@ function checkForBingo()
 ```javascript
 function startCalling()
 ```
+Sets all counters to the start position. Removes all "alert-success" classes to clear the boards. Once all the UI has been reset the runGame() function is ran for each player.
+
 
 
 
