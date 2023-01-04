@@ -3,19 +3,23 @@ Functionality is best understood reading from the bottom up here.
 ```javascript
 function setPlayerMoney(passPlayerMoney) 
 ```
-
-
+This is a tradition way all my game pass money from one game to the next using local storage. It also will apply monetary values to the UI when needed.
 
 ```javascript
 function checkForBingo() 
 ```
+
+This starts off with a for loop through each player. From there, each success square is compiled/added up. Every time a square "B" is called, for example, the "theB" variable is incremented one time. Same goes for all the other letters and numbers is each square called. these are acquired by iterating through each player "alert-success" squares individually and gathering the data sets "data-rowid" and "data-columnid." There are also 2 array that represent the diagonal wins, which are not increment. However they are arrays which get a win pushed to them. Once their length equals five, that's a diagonal win. All the variables mention ed that have been adding up are then listed into an array where the javascript search for a 5. If a 5 appears there is a winner. If player1 has no 5 they have lost   playerMoney = (playerMoney - bet);, otherwise player1 has won   playerMoney = (playerMoney + bet);. Either way, the setPlayerMoney() function will be called. 
+
+
+
 
 
 ```javascript
 function startCalling()
 ```
 
-First the "select next" button is disabled to avoid error during this process. Similar to before we provide a rule for each column to follow based on the number allows in each column (see below) in runGame() function. then, the javascript pick a number within the range of each column, it must be a number that has not been called therefore, the id is compared to each number in the "calledPublically" array. If it has not been called, it is added to the list and any player that has this square is awarded the green "alert-success" class, exepte for the  user. They must find their own squares while the variable, runAuto, is false.
+First the "select next" button is disabled to avoid error during this process. Similar to before we provide a rule for each column to follow based on the number allows in each column (see below) in runGame() function. then, the javascript pick a number within the range of each column, it must be a number that has not been called therefore, the id is compared to each number in the "calledPublically" array. If it has not been called, it is added to the list and any player that has this square is awarded the green "alert-success" class, except for the  user. They must find their own squares while the variable, runAuto, is false.
 At the bottom of this function the "upToFour" variable is incremented so the next iteration will know which column is assign which numbers and checkForBingo() is fired off.
 
 
