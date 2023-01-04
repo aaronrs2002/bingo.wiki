@@ -15,7 +15,8 @@ function checkForBingo()
 function startCalling()
 ```
 
-
+First the "select next" button is disabled to avoid error during this process. Similar to before we provide a rule for each column to follow based on the number allows in each column (see below) in runGame() function. then, the javascript pick a number within the range of each column, it must be a number that has not been called therefore, the id is compared to each number in the "calledPublically" array. If it has not been called, it is added to the list and any player that has this square is awarded the green "alert-success" class, exepte for the  user. They must find their own squares while the variable, runAuto, is false.
+At the bottom of this function the "upToFour" variable is incremented so the next iteration will know which column is assign which numbers and checkForBingo() is fired off.
 
 
 ```javascript
