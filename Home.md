@@ -4,7 +4,7 @@
 
 - js/
 
-	- [functionality.js](https://github.com/aaronrs2002/bingo/wiki/functionality.js) - Specific functionality for “black-jack” application
+	- [functionality.js](https://github.com/aaronrs2002/bingo/wiki/functionality.js) - Specific functionality for “bingo” application
 	
 
 - Index.html
